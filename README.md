@@ -1,4 +1,3 @@
-Readme · MD
 # YTStore — Distributed Cold Storage on YouTube
  
 YTStore is a distributed object storage system that encodes arbitrary binary data into video frames and uploads them to YouTube, using YouTube's infrastructure as a free, globally redundant storage backend. Inspired by S3, built for learning distributed systems concepts.
